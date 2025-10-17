@@ -1,0 +1,1 @@
+#penggabungan dua string
